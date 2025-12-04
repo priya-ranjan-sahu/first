@@ -1,0 +1,35 @@
+h1 {
+  color: crimson;
+  text-align: center;
+  font-weight: 100;
+}
+
+body {
+    background-color:burlywood;
+}
+
+button {
+  color: black;
+  background-color: bisque;
+}
+
+p {
+    color: darkgreen;
+    font-weight: bolder;
+}
+
+.abc{
+  background-color: beige;
+}
+
+.button{
+  background-color: chocolate;
+}
+
+.xyz {
+  color: brown;
+}
+
+#welcome {
+  color: red;
+}

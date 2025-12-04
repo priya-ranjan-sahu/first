@@ -1,0 +1,28 @@
+.form{
+    background-color: gray;
+    border-radius: 20px;
+}
+
+.name {
+    color: yellow;
+}
+
+.branch{
+    color: red;
+}
+.reg{
+    color: yellow;
+}
+
+.num{
+    color:rgb(103, 63, 52);
+}
+
+.email{
+    color: aqua;
+}
+
+.thanks{
+    color: red;
+    background-color:deepskyblue;
+}
